@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCNexus | Tudo sobre Computadores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#conteudo-principal" class="sr-only">Pular para o conteúdo principal</a>
+    <capturas src="capturas/solo leveling.webp"></capturas>
+
+    <header class="header" role="banner">
+        <div class="header__container">
+            <div class="logo">PCNexus<span class="logo-dot">.</span></div>
+            
+            <div class="accessibility-tools" role="toolbar" aria-label="Ferramentas de Acessibilidade">
+                <button id="btn-diminuir-fonte" aria-label="Diminuir tamanho do texto">A-</button>
+                <button id="btn-aumentar-fonte" aria-label="Aumentar tamanho do texto">A+</button>
+                <button id="btn-contraste" aria-label="Alternar modo de alto contraste">
+                    <span class="icon" aria-hidden="true">◑</span> Alto Contraste
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="conteudo-principal" role="main">
+        
+        <section class="hero reveal" aria-labelledby="hero-title">
+            <div class="hero__grid" style="grid-template-columns: 1fr; max-width: 800px; text-align: center;">
+                <div class="hero__content">
+                    <h1 id="hero-title">Tudo sobre computadores<span class="text-highlight">_</span></h1>
+                    <p>Do hardware de alto desempenho às otimizações de software. Encontre guias, análises e as melhores soluções para o seu setup.</p>
+                    <a href="pecas.html" class="btn-primary">Acessar Conteúdo</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="recursos" class="carousel-section reveal" aria-labelledby="carousel-title">
+            <h2 id="carousel-title" class="section-title">Nossos Pilares</h2>
+            
+            <div class="carousel" role="region" aria-label="Carrossel de Recursos">
+                <div class="carousel__track-container">
+                    <ul class="carousel__track" id="carousel-track">
+                        </ul>
+                </div>
+                
+                <div class="carousel__controls">
+                    <button class="carousel__button carousel__button--prev" id="prev-btn" aria-label="Slide anterior">❮</button>
+                    <button class="carousel__button carousel__button--next" id="next-btn" aria-label="Próximo slide">❯</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section reveal" aria-labelledby="faq-title">
+            <h2 id="faq-title" class="section-title">Perguntas Frequentes</h2>
+            <div class="accordion" id="faq-accordion">
+                </div>
+        </section>
+
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <p>&copy; 2026 PCNexus. O seu portal definitivo sobre o mundo da computação.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
